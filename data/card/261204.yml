@@ -1,0 +1,180 @@
+about:
+  description: "Lightpanda: the headless browser designed for AI and automation"
+  license: AGPL-3.0
+  homepage: https://lightpanda.io
+  head: 612c61a
+  archived: false
+  latestVersion: "1.0.7-rc1"
+  latestRelease: "1.0.6"
+  latestPrerelease: "1.0.7-rc1"
+  collectedAt: 2026-12-04T03:21:17Z
+timeline:
+  created: 2023-02-07
+  lastCommit: 2026-12-04
+  lastVersion: 2026-12-02
+  lastRelease: 2026-11-27
+  lastPrerelease: 2026-12-02
+popularity:
+  star: 42873
+  watcher: 106
+  fork: 2173
+  release: 35
+  contributor: 106
+  pullRequest: 4224
+  issue: 690
+language:
+  Zig: 13403083
+  HTML: 3783259
+  Linker Script: 373923
+  Rust: 171720
+  JavaScript: 64025
+  Shell: 20303
+  Nix: 8973
+  Python: 7543
+  Makefile: 6146
+  Dockerfile: 3510
+  Go: 1136
+totalBytes: 17843621
+recent:
+  last30d:
+    since: 2026-11-04
+    release: 10
+    mergedPR: 349
+    openPR: 22
+    closedIssue: 45
+    openIssue: 13
+    commit: 995
+  last60d:
+    since: 2026-10-05
+    release: 12
+    mergedPR: 891
+    openPR: 24
+    closedIssue: 105
+    openIssue: 24
+    commit: 2564
+  last90d:
+    since: 2026-09-05
+    release: 14
+    mergedPR: 1205
+    openPR: 26
+    closedIssue: 147
+    openIssue: 26
+    commit: 3534
+  last180d:
+    since: 2026-06-07
+    release: 21
+    mergedPR: 1799
+    openPR: 26
+    closedIssue: 221
+    openIssue: 32
+    commit: 5586
+  last360d:
+    since: 2025-12-09
+    release: 34
+    mergedPR: 2904
+    openPR: 26
+    closedIssue: 391
+    openIssue: 46
+    commit: 9592
+  last720d:
+    since: 2024-12-14
+    release: 34
+    mergedPR: 3613
+    openPR: 26
+    closedIssue: 542
+    openIssue: 55
+    commit: 11683
+total:
+  release: 35
+  mergedPR: 3836
+  openPR: 26
+  closedIssue: 633
+  openIssue: 57
+  commit: 12826
+---
+path: /home/runner/.x-repo/github.com/lightpanda-io/browser
+collectedAt: 2026-12-04T03:21:33Z
+loc:
+  Zig:
+    code: 264302
+    comments: 40459
+    blanks: 40465
+    files: 721
+  Html:
+    code: 15675
+    comments: 1334
+    blanks: 5152
+    files: 704
+  Rust:
+    code: 4186
+    comments: 317
+    blanks: 401
+    files: 8
+  JavaScript:
+    code: 1553
+    comments: 209
+    blanks: 195
+    files: 136
+  Json:
+    code: 856
+    comments: 0
+    blanks: 0
+    files: 1
+  Sh:
+    code: 426
+    comments: 74
+    blanks: 62
+    files: 4
+  Nix:
+    code: 279
+    comments: 13
+    blanks: 50
+    files: 4
+  Python:
+    code: 149
+    comments: 14
+    blanks: 0
+    files: 3
+  Makefile:
+    code: 100
+    comments: 44
+    blanks: 27
+    files: 1
+  Dockerfile:
+    code: 57
+    comments: 16
+    blanks: 18
+    files: 1
+  Toml:
+    code: 49
+    comments: 8
+    blanks: 8
+    files: 4
+  Go:
+    code: 41
+    comments: 0
+    blanks: 7
+    files: 1
+  Xml:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 654
+    blanks: 205
+    files: 10
+  Text:
+    code: 0
+    comments: 22302
+    blanks: 2
+    files: 3
+total:
+  code: 356980
+  comments: 72420
+  blanks: 55746
+  files: 1602
+---
+
+---
