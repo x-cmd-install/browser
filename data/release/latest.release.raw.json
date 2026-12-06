@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 74813512,
       "digest": "sha256:ab128c4ee3e4892781be117f0c1efe7ba00b71922fd12e507568ab4f48610511",
-      "download_count": 86,
+      "download_count": 145,
       "created_at": "2026-12-04T10:41:30Z",
       "updated_at": "2026-12-04T10:41:32Z",
       "browser_download_url": "https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-aarch64-linux"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 51255312,
       "digest": "sha256:c2b0e256f383871f7eeb80b608d3cc0c41045fb12cd97cb0f5ff31d0cfde2060",
-      "download_count": 16,
+      "download_count": 24,
       "created_at": "2026-12-04T10:41:32Z",
       "updated_at": "2026-12-04T10:41:34Z",
       "browser_download_url": "https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-aarch64-linux.debug"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 91824616,
       "digest": "sha256:5dd68481f143d373bde21e1d7c567b39e36d962ed8acddf95f6992cfceafbbbc",
-      "download_count": 350,
+      "download_count": 559,
       "created_at": "2026-12-04T10:41:18Z",
       "updated_at": "2026-12-04T10:41:22Z",
       "browser_download_url": "https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-aarch64-macos"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 17062,
       "digest": "sha256:20d9fcd4f3a492948118e8d67c8622fe5dbd24f4f7a7516c990eb20b9c564093",
-      "download_count": 12,
+      "download_count": 19,
       "created_at": "2026-12-04T10:43:39Z",
       "updated_at": "2026-12-04T10:43:39Z",
       "browser_download_url": "https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-docs.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 77473096,
       "digest": "sha256:955491863b0eec8c92a2093697205d331a8944174965ba3f772c67492e3a4d16",
-      "download_count": 470,
+      "download_count": 840,
       "created_at": "2026-12-04T10:43:34Z",
       "updated_at": "2026-12-04T10:43:36Z",
       "browser_download_url": "https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-x86_64-linux"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 49135808,
       "digest": "sha256:1e16a6e99a8ffbdb66dbe888a32bf5f3388ee54ab5cf50362205235430b39096",
-      "download_count": 13,
+      "download_count": 22,
       "created_at": "2026-12-04T10:43:36Z",
       "updated_at": "2026-12-04T10:43:38Z",
       "browser_download_url": "https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-x86_64-linux.debug"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 95654961,
       "digest": "sha256:05ba7d318741790d641da23f942c8e1ed8ddf5e4e4c29888584d39d6c2e4877c",
-      "download_count": 32,
+      "download_count": 48,
       "created_at": "2026-12-04T10:39:30Z",
       "updated_at": "2026-12-04T10:39:34Z",
       "browser_download_url": "https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-x86_64-macos"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 20241832,
       "digest": "sha256:c4b9dd3e15c10b8e66d5b07d15ca3e7f03217ca42bc9edc5f28146ad2bd79424",
-      "download_count": 46,
+      "download_count": 74,
       "created_at": "2026-12-04T10:44:26Z",
       "updated_at": "2026-12-04T10:44:27Z",
       "browser_download_url": "https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda_1.0.7_amd64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 18088000,
       "digest": "sha256:60904a5f50cb656eef8179c0d1a4cf8f92609fce835cbdad8ee3b04d7d67fc0d",
-      "download_count": 30,
+      "download_count": 39,
       "created_at": "2026-12-04T10:44:24Z",
       "updated_at": "2026-12-04T10:44:25Z",
       "browser_download_url": "https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda_1.0.7_arm64.deb"
