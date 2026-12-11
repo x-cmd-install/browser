@@ -14,14 +14,14 @@ x install browser
 
 ## 代码洞察
 
-合计: **298,027** 行代码（覆盖前 5 种语言、共 **1612** 个文件）。
+合计: **299,860** 行代码（覆盖前 5 种语言、共 **1627** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Zig | 273,862 | 42,018 | 41,503 | 735 |
-| Html | 16,442 | 1,377 | 5,344 | 729 |
+| Zig | 275,442 | 42,239 | 41,695 | 738 |
+| Html | 16,679 | 1,391 | 5,411 | 740 |
 | Rust | 4,204 | 319 | 402 | 8 |
-| JavaScript | 1,560 | 212 | 195 | 139 |
+| JavaScript | 1,576 | 214 | 196 | 140 |
 | Json | 856 | 0 | 0 | 1 |
 
 ## 源代码
@@ -32,42 +32,42 @@ x install browser
 
 ## 发布
 
-- **最新版本**: `1.0.8-rc1` (2026-12-04)
-- **最近提交**: 2026-12-10
+- **最新版本**: `1.0.8` (2026-12-11)
+- **最近提交**: 2026-12-11
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 43,099 · **Fork**: 2,188 · **开放 issue**: 728 · **贡献者**: 110
+- **Star**: 43,121 · **Fork**: 2,193 · **开放 issue**: 732 · **贡献者**: 110
 
 ## 累计统计
 
-- **发布数**: 37 · **已合并 PR**: 3933 · **开放 PR**: 35 · **已关闭 issue**: 661 · **开放 issue**: 67 · **提交数**: 13114
+- **发布数**: 39 · **已合并 PR**: 3960 · **开放 PR**: 31 · **已关闭 issue**: 663 · **开放 issue**: 69 · **提交数**: 13174
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 11 | 365 | 29 | 63 | 22 | 996 |
-| last60d | 2026-10-11 | 14 | 891 | 33 | 122 | 33 | 2522 |
-| 90d | 2026-09-11 | 16 | 1246 | 34 | 163 | 35 | 3640 |
-| last180d | 2026-06-13 | 23 | 1842 | 35 | 232 | 41 | 5721 |
-| 360d | 2025-12-15 | 36 | 2992 | 35 | 416 | 56 | 9833 |
-| last720d | 2024-12-20 | 36 | 3709 | 35 | 568 | 65 | 11966 |
+| 30d | 2026-11-11 | 13 | 378 | 25 | 64 | 25 | 1056 |
+| last60d | 2026-10-12 | 16 | 900 | 29 | 123 | 35 | 2582 |
+| 90d | 2026-09-12 | 18 | 1270 | 30 | 165 | 37 | 3700 |
+| last180d | 2026-06-14 | 25 | 1869 | 31 | 234 | 43 | 5781 |
+| 360d | 2025-12-16 | 38 | 3019 | 31 | 418 | 58 | 9893 |
+| last720d | 2024-12-21 | 38 | 3736 | 31 | 570 | 67 | 12026 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [lightpanda-aarch64-linux](https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-aarch64-linux) | 71.3 MiB | `native/linux/arm64` |
-| [lightpanda-aarch64-linux.debug](https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-aarch64-linux.debug) | 48.9 MiB | `native/linux/arm64` |
-| [lightpanda-aarch64-macos](https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-aarch64-macos) | 87.6 MiB | `native/darwin/arm64` |
-| [lightpanda-docs.tar.gz](https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-docs.tar.gz) | 16.7 KiB | `native/unknown` |
-| [lightpanda-x86_64-linux](https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-x86_64-linux) | 73.9 MiB | `native/linux/x64` |
-| [lightpanda-x86_64-linux.debug](https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-x86_64-linux.debug) | 46.9 MiB | `native/linux/x64` |
-| [lightpanda-x86_64-macos](https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda-x86_64-macos) | 91.2 MiB | `native/darwin/x64` |
-| [lightpanda_1.0.7_amd64.deb](https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda_1.0.7_amd64.deb) | 19.3 MiB | `runtime/deb/amd64` |
-| [lightpanda_1.0.7_arm64.deb](https://github.com/lightpanda-io/browser/releases/download/1.0.7/lightpanda_1.0.7_arm64.deb) | 17.3 MiB | `runtime/deb/arm64` |
+| [lightpanda-aarch64-linux](https://github.com/lightpanda-io/browser/releases/download/1.0.8/lightpanda-aarch64-linux) | 71.7 MiB | `native/linux/arm64` |
+| [lightpanda-aarch64-linux.debug](https://github.com/lightpanda-io/browser/releases/download/1.0.8/lightpanda-aarch64-linux.debug) | 49.3 MiB | `native/linux/arm64` |
+| [lightpanda-aarch64-macos](https://github.com/lightpanda-io/browser/releases/download/1.0.8/lightpanda-aarch64-macos) | 87.9 MiB | `native/darwin/arm64` |
+| [lightpanda-docs.tar.gz](https://github.com/lightpanda-io/browser/releases/download/1.0.8/lightpanda-docs.tar.gz) | 17.0 KiB | `native/unknown` |
+| [lightpanda-x86_64-linux](https://github.com/lightpanda-io/browser/releases/download/1.0.8/lightpanda-x86_64-linux) | 74.2 MiB | `native/linux/x64` |
+| [lightpanda-x86_64-linux.debug](https://github.com/lightpanda-io/browser/releases/download/1.0.8/lightpanda-x86_64-linux.debug) | 47.2 MiB | `native/linux/x64` |
+| [lightpanda-x86_64-macos](https://github.com/lightpanda-io/browser/releases/download/1.0.8/lightpanda-x86_64-macos) | 91.6 MiB | `native/darwin/x64` |
+| [lightpanda_1.0.8_amd64.deb](https://github.com/lightpanda-io/browser/releases/download/1.0.8/lightpanda_1.0.8_amd64.deb) | 19.4 MiB | `runtime/deb/amd64` |
+| [lightpanda_1.0.8_arm64.deb](https://github.com/lightpanda-io/browser/releases/download/1.0.8/lightpanda_1.0.8_arm64.deb) | 17.3 MiB | `runtime/deb/arm64` |
 
 ## 改进这些数据
 
@@ -78,4 +78,4 @@ browser 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T15:31:20Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T17:20:58Z._
