@@ -14,12 +14,12 @@ x install browser
 
 ## Code insight
 
-Total: **308,320** lines of code across **1666** files in the top 5 languages.
+Total: **308,910** lines of code across **1671** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Zig | 283,105 | 43,271 | 42,543 | 742 |
-| Html | 17,357 | 1,444 | 5,567 | 773 |
+| Zig | 283,587 | 43,369 | 42,550 | 742 |
+| Html | 17,465 | 1,448 | 5,596 | 778 |
 | Rust | 4,306 | 330 | 409 | 8 |
 | JavaScript | 1,580 | 214 | 196 | 142 |
 | Json | 869 | 0 | 0 | 1 |
@@ -33,27 +33,27 @@ Total: **308,320** lines of code across **1666** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.0.10` (2026-12-18)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 43,581 · **Forks**: 2,231 · **Open issues**: 775 · **Contributors**: 113
+- **Stars**: 43,624 · **Forks**: 2,234 · **Open issues**: 785 · **Contributors**: 114
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 4089 · **Open PRs**: 46 · **Closed issues**: 692 · **Open issues**: 83 · **Commits**: 13504
+- **Releases**: 43 · **Merged PRs**: 4110 · **Open PRs**: 53 · **Closed issues**: 697 · **Open issues**: 88 · **Commits**: 13555
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 12 | 401 | 41 | 74 | 39 | 964 |
-| last60d | 2026-10-22 | 19 | 843 | 43 | 127 | 48 | 2236 |
-| 90d | 2026-09-22 | 21 | 1304 | 45 | 189 | 52 | 3606 |
-| last180d | 2026-06-24 | 27 | 1938 | 46 | 255 | 58 | 5863 |
-| 360d | 2025-12-26 | 42 | 3130 | 46 | 444 | 72 | 10076 |
-| last720d | 2024-12-31 | 42 | 3862 | 46 | 598 | 81 | 12354 |
+| 30d | 2026-11-22 | 12 | 419 | 48 | 77 | 46 | 1016 |
+| last60d | 2026-10-23 | 19 | 847 | 50 | 126 | 53 | 2288 |
+| 90d | 2026-09-23 | 21 | 1310 | 52 | 193 | 58 | 3658 |
+| last180d | 2026-06-25 | 27 | 1955 | 53 | 260 | 63 | 5915 |
+| 360d | 2025-12-27 | 42 | 3151 | 53 | 449 | 77 | 10128 |
+| last720d | 2025-01-01 | 42 | 3883 | 53 | 603 | 86 | 12402 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for browser lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:58:07Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:22:35Z._
