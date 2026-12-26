@@ -14,12 +14,12 @@ x install browser
 
 ## Code insight
 
-Total: **311,526** lines of code across **1685** files in the top 5 languages.
+Total: **312,511** lines of code across **1688** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Zig | 285,923 | 43,800 | 42,972 | 743 |
-| Html | 17,739 | 1,468 | 5,678 | 791 |
+| Zig | 286,861 | 43,879 | 43,083 | 743 |
+| Html | 17,786 | 1,468 | 5,690 | 794 |
 | Rust | 4,310 | 332 | 409 | 8 |
 | JavaScript | 1,582 | 214 | 196 | 142 |
 | Json | 869 | 0 | 0 | 1 |
@@ -32,42 +32,46 @@ Total: **311,526** lines of code across **1685** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `1.0.11-rc1` (2026-12-18)
-- **Last commit**: 2026-12-24
-- **Assets in release**: 9
+- **Latest**: `1.0.11` (2026-12-25)
+- **Last commit**: 2026-12-26
+- **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 43,840 · **Forks**: 2,252 · **Open issues**: 801 · **Contributors**: 115
+- **Stars**: 43,871 · **Forks**: 2,254 · **Open issues**: 801 · **Contributors**: 116
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 4161 · **Open PRs**: 65 · **Closed issues**: 706 · **Open issues**: 95 · **Commits**: 13690
+- **Releases**: 45 · **Merged PRs**: 4170 · **Open PRs**: 76 · **Closed issues**: 710 · **Open issues**: 91 · **Commits**: 13717
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 13 | 437 | 61 | 90 | 52 | 1152 |
-| last60d | 2026-10-26 | 19 | 869 | 63 | 136 | 57 | 2424 |
-| 90d | 2026-09-26 | 22 | 1335 | 64 | 202 | 65 | 3794 |
-| last180d | 2026-06-28 | 28 | 1987 | 65 | 271 | 70 | 6051 |
-| 360d | 2025-12-30 | 43 | 3194 | 65 | 457 | 84 | 10264 |
-| last720d | 2025-01-04 | 43 | 3933 | 65 | 612 | 93 | 12537 |
+| 30d | 2026-11-26 | 12 | 428 | 71 | 89 | 48 | 1181 |
+| last60d | 2026-10-27 | 20 | 855 | 74 | 138 | 53 | 2453 |
+| 90d | 2026-09-27 | 23 | 1337 | 75 | 203 | 61 | 3823 |
+| last180d | 2026-06-29 | 29 | 1992 | 76 | 274 | 66 | 6080 |
+| 360d | 2025-12-31 | 44 | 3203 | 76 | 461 | 80 | 10293 |
+| last720d | 2025-01-05 | 44 | 3942 | 76 | 616 | 89 | 12564 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [lightpanda-aarch64-linux](https://github.com/lightpanda-io/browser/releases/download/1.0.10/lightpanda-aarch64-linux) | 71.8 MiB | `native/linux/arm64` |
-| [lightpanda-aarch64-linux.debug](https://github.com/lightpanda-io/browser/releases/download/1.0.10/lightpanda-aarch64-linux.debug) | 49.1 MiB | `native/linux/arm64` |
-| [lightpanda-aarch64-macos](https://github.com/lightpanda-io/browser/releases/download/1.0.10/lightpanda-aarch64-macos) | 88.1 MiB | `native/darwin/arm64` |
-| [lightpanda-docs.tar.gz](https://github.com/lightpanda-io/browser/releases/download/1.0.10/lightpanda-docs.tar.gz) | 17.1 KiB | `native/unknown` |
-| [lightpanda-x86_64-linux](https://github.com/lightpanda-io/browser/releases/download/1.0.10/lightpanda-x86_64-linux) | 74.3 MiB | `native/linux/x64` |
-| [lightpanda-x86_64-linux.debug](https://github.com/lightpanda-io/browser/releases/download/1.0.10/lightpanda-x86_64-linux.debug) | 47.1 MiB | `native/linux/x64` |
-| [lightpanda-x86_64-macos](https://github.com/lightpanda-io/browser/releases/download/1.0.10/lightpanda-x86_64-macos) | 91.7 MiB | `native/darwin/x64` |
-| [lightpanda_1.0.10_amd64.deb](https://github.com/lightpanda-io/browser/releases/download/1.0.10/lightpanda_1.0.10_amd64.deb) | 19.5 MiB | `runtime/deb/amd64` |
-| [lightpanda_1.0.10_arm64.deb](https://github.com/lightpanda-io/browser/releases/download/1.0.10/lightpanda_1.0.10_arm64.deb) | 17.4 MiB | `runtime/deb/arm64` |
+| [lightpanda-aarch64-linux](https://github.com/lightpanda-io/browser/releases/download/1.0.11/lightpanda-aarch64-linux) | 72.0 MiB | `native/linux/arm64` |
+| [lightpanda-aarch64-linux-musl](https://github.com/lightpanda-io/browser/releases/download/1.0.11/lightpanda-aarch64-linux-musl) | 72.3 MiB | `native/linux/arm64/musl` |
+| [lightpanda-aarch64-linux-musl.debug](https://github.com/lightpanda-io/browser/releases/download/1.0.11/lightpanda-aarch64-linux-musl.debug) | 50.2 MiB | `native/linux/arm64/musl` |
+| [lightpanda-aarch64-linux.debug](https://github.com/lightpanda-io/browser/releases/download/1.0.11/lightpanda-aarch64-linux.debug) | 49.5 MiB | `native/linux/arm64` |
+| [lightpanda-aarch64-macos](https://github.com/lightpanda-io/browser/releases/download/1.0.11/lightpanda-aarch64-macos) | 88.3 MiB | `native/darwin/arm64` |
+| [lightpanda-docs.tar.gz](https://github.com/lightpanda-io/browser/releases/download/1.0.11/lightpanda-docs.tar.gz) | 16.6 KiB | `native/unknown` |
+| [lightpanda-x86_64-linux](https://github.com/lightpanda-io/browser/releases/download/1.0.11/lightpanda-x86_64-linux) | 74.5 MiB | `native/linux/x64` |
+| [lightpanda-x86_64-linux-musl](https://github.com/lightpanda-io/browser/releases/download/1.0.11/lightpanda-x86_64-linux-musl) | 74.9 MiB | `native/linux/x64/musl` |
+| [lightpanda-x86_64-linux-musl.debug](https://github.com/lightpanda-io/browser/releases/download/1.0.11/lightpanda-x86_64-linux-musl.debug) | 48.1 MiB | `native/linux/x64/musl` |
+| [lightpanda-x86_64-linux.debug](https://github.com/lightpanda-io/browser/releases/download/1.0.11/lightpanda-x86_64-linux.debug) | 47.5 MiB | `native/linux/x64` |
+| [lightpanda-x86_64-macos](https://github.com/lightpanda-io/browser/releases/download/1.0.11/lightpanda-x86_64-macos) | 91.9 MiB | `native/darwin/x64` |
+| [lightpanda_1.0.11_amd64.deb](https://github.com/lightpanda-io/browser/releases/download/1.0.11/lightpanda_1.0.11_amd64.deb) | 19.5 MiB | `runtime/deb/amd64` |
+| [lightpanda_1.0.11_arm64.deb](https://github.com/lightpanda-io/browser/releases/download/1.0.11/lightpanda_1.0.11_arm64.deb) | 17.4 MiB | `runtime/deb/arm64` |
 
 ## Improve this data
 
@@ -78,4 +82,4 @@ Install metadata for browser lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:29:11Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T07:04:18Z._
